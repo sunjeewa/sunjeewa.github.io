@@ -2,4 +2,4 @@
 User-agent:*
 Disallow:
 
-Sitemap: https://www.sunjeewa.org/sitemap.xml
+Sitemap: https://www.sanjeewa.org/sitemap.xml
